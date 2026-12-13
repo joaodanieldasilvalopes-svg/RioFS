@@ -1,0 +1,11 @@
+# Unreal generated files
+**/Binaries/
+**/Intermediate/
+**/DerivedDataCache/
+**/Saved/
+**/.vs/
+*.sln
+# Local editor files
+.DS_Store
+Thumbs.db
+*.user
