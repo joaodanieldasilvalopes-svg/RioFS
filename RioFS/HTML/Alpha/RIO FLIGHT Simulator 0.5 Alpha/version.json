@@ -1,0 +1,12 @@
+{
+  "name": "RIO FLIGHT Simulator 0.5 Alpha",
+  "edition": "HTML",
+  "version": "0.5 Alpha",
+  "technicalVersion": "4.2.7.2.4",
+  "status": "playable-alpha",
+  "packageUploaded": false,
+  "packageFile": "RIO_FLIGHT_SIMULATOR_0.5_Alpha.tar.xz",
+  "bytes": 259634292,
+  "sha256": "b5730fe13f96b8a9d82c4e26fb5807139bbe9f4417ff939b5bc37c2bb5bcc960",
+  "releaseTag": "classic-v0.5-alpha"
+}
